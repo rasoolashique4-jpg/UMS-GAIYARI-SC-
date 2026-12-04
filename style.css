@@ -222,6 +222,76 @@ footer {
     min-height: 260px;
   }
   }
+#leave {
+  background: #f4f8f6;
+  padding: 25px;
+  margin: 25px 12px;
+  border-radius: 15px;
+}
+
+#leave h2 {
+  text-align: center;
+  color: #087653;
+  font-size: 26px;
+  margin-bottom: 25px;
+}
+
+#leaveForm {
+  max-width: 500px;
+  width: 100%;
+  margin: auto;
+}
+
+#leaveForm label {
+  display: block;
+  width: 100%;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #174b3b;
+}
+
+#leaveForm input,
+#leaveForm select,
+#leaveForm textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin-top: 7px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+}
+
+#leaveForm textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+#leaveForm button {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-top: 20px;
+  background: #087653;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+#leaveForm button:hover {
+  background: #065c40;
+}
+
+@media (max-width: 600px) {
+  #leave {
+    padding: 15px;
+    margin: 15px 8px;
+  }
+}
 
 
 
