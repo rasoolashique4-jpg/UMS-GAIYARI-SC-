@@ -1,16 +1,16 @@
+
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>UMS Gaiyari SC - Araria, Bihar</title>
-    <link rel="stylesheet" href="style.css"
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UMS GAIYARI SC</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-   </div>
- 
+
 <header>
-  <strong>🏫 UMS GAIYARI SC</strong>
+  <h2>🏫 UMS GAIYARI SC</h2>
   <nav>
     <a href="#home">होम</a>
     <a href="#about">विद्यालय</a>
@@ -18,21 +18,122 @@
     <a href="#facilities">सुविधाएँ</a>
     <a href="#gallery">गैलरी</a>
     <a href="#address">पता</a>
+    <a href="#leave">Leave Application</a>
   </nav>
 </header>
 
+<section class="hero" id="home">
+  <h1>UMS GAIYARI SC</h1>
+  <p>शिक्षा से उज्ज्वल भविष्य की ओर</p>
+  <p>स्थापना वर्ष: 1976</p>
+</section>
+
+<section class="section" id="about">
+  <h2>विद्यालय परिचय</h2>
+  <div class="about">
+    <div>
+      <p><b>विद्यालय का नाम:</b> UMS GAIYARI SC</p>
+      <p><b>प्रधानाध्यापक:</b> Manoj Kumar Chaudhary</p>
+      <p><b>स्थापना वर्ष:</b> 1976</p>
+      <p><b>UDISE कोड:</b> 10071206704</p>
+      <p><b>कक्षाएँ:</b> कक्षा 1 से 8 तक</p>
+      <p><b>शिक्षा का माध्यम:</b> हिंदी</p>
+    </div>
+    <img src="IMG-20261129-WA7000.jpg" alt="विद्यालय भवन">
+  </div>
+</section>
+
+<section class="section" id="teachers">
+  <h2>शिक्षक विवरण</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>11</h3>
+      <p>कुल शिक्षक</p>
+    </div>
+    <div class="card">
+      <h3>1</h3>
+      <p>पुरुष शिक्षक</p>
+    </div>
+    <div class="card">
+      <h3>10</h3>
+      <p>महिला शिक्षिका</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="facilities">
+  <h2>विद्यालय की सुविधाएँ</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>🏫 क्लासरूम</h3>
+      <p>11 कमरे उपलब्ध</p>
+    </div>
+    <div class="card">
+      <h3>📚 लाइब्रेरी</h3>
+      <p>226 किताबें उपलब्ध</p>
+    </div>
+    <div class="card">
+      <h3>⚡ बिजली</h3>
+      <p>बिजली की सुविधा</p>
+    </div>
+    <div class="card">
+      <h3>💧 पीने का पानी</h3>
+      <p>हैंडपंप की सुविधा</p>
+    </div>
+    <div class="card">
+      <h3>🚻 शौचालय</h3>
+      <p>लड़के और लड़कियों के लिए अलग</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <h2>विद्यालय फोटो गैलरी</h2>
+  <div class="gallery">
+    <img src="IMG-20261129-WA7000.jpg" alt="विद्यालय फोटो 1">
+    <img src="IMG-20261129-WA0017.jpg" alt="विद्यालय फोटो 2">
+    <img src="IMG-20261129-WA0018.jpg" alt="विद्यालय फोटो 3">
+  </div>
+</section>
+
+<section class="section" id="address">
+  <h2>पता एवं स्थान</h2>
+  <p><b>गाँव:</b> Gaiyari</p>
+  <p><b>वार्ड:</b> 15</p>
+  <p><b>प्रखंड:</b> Araria</p>
+  <p><b>जिला:</b> Araria</p>
+  <p><b>राज्य:</b> Bihar</p>
+  <p><b>पिन कोड:</b> 854311</p>
+</section>
+
+<section class="section">
+  <h2>आस-पास के स्कूल</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>MDR Islamiya Gaiyari</h3>
+      <p>UDISE: 10071206705</p>
+    </div>
+    <div class="card">
+      <h3>MS Gaiyari</h3>
+      <p>UDISE: 10071206701</p>
+    </div>
+  </div>
+</section>
+
+<!-- STUDENT LEAVE APPLICATION -->
 <section class="section" id="leave">
   <h2>Student Leave Application</h2>
+  <p>छुट्टी के लिए नीचे दिया गया फॉर्म भरें।</p>
 
   <form id="leaveForm">
 
-    <label>Student Name</label>
+    <label>Student Name / छात्र का नाम</label>
     <input type="text" name="studentName"
-      placeholder="Enter Student Name" required>
+      placeholder="छात्र का नाम लिखें" required>
 
-    <label>Class</label>
+    <label>Class / कक्षा</label>
     <select name="class" required>
-      <option value="">Select Class</option>
+      <option value="">कक्षा चुनें</option>
       <option>Class 1</option>
       <option>Class 2</option>
       <option>Class 3</option>
@@ -43,133 +144,56 @@
       <option>Class 8</option>
     </select>
 
-    <label>Roll Number</label>
-    <input type="number" name="roll" required>
+    <label>Roll Number / रोल नंबर</label>
+    <input type="number" name="roll"
+      placeholder="रोल नंबर लिखें" required>
 
-    <label>Leave From</label>
+    <label>Leave From / छुट्टी शुरू होने की तारीख</label>
     <input type="date" name="fromDate" required>
 
-    <label>Leave To</label>
+    <label>Leave To / छुट्टी समाप्त होने की तारीख</label>
     <input type="date" name="toDate" required>
 
-    <label>Reason</label>
+    <label>Reason / छुट्टी का कारण</label>
     <textarea name="reason"
-      placeholder="Write Leave Reason" required></textarea>
+      placeholder="छुट्टी का कारण लिखें" required></textarea>
 
-    <label>Parent Name</label>
-    <input type="text" name="parentName" required>
+    <label>Parent Name / अभिभावक का नाम</label>
+    <input type="text" name="parentName"
+      placeholder="अभिभावक का नाम लिखें" required>
 
     <button type="submit">Submit Application</button>
-
   </form>
-</section>
 
-<section class="hero" id="home">
-  <h1>UMS Gaiyari SC</h1>
-  <p>शिक्षा से उज्ज्वल भविष्य की ओर · स्थापना: 1976</p>
-</section>
-
-<section class="section" id="about">
-  <div class="about">
-    <div>
-      <h2>विद्यालय परिचय</h2>
-      <p>UMS Gaiyari SC एक सरकारी विद्यालय है जहाँ कक्षा 1 से 8 तक निःशुल्क शिक्षा दी जाती है।</p>
-      <p><b>हेडमास्टर:</b> मनोज कुमार चौधरी (MANOJ KUMAR CHAUDHARY)</p>
-      <p><b>स्थापना वर्ष:</b> 1976</p>
-      <p><b>UDISE कोड:</b> 10071206704</p>
-      <p><b>कक्षाएँ:</b> कक्षा 1 से 8 तक (हिंदी माध्यम)</p>
-    </div>
-    <img src= "IMG-20261129-WA7000.jpg" alt="विद्यालय भवन">
-  </div>
-
-  <div class="table-wrap">
-    <table>
-      <tr><th>विद्यालय का नाम</th><td>Ums Gaiyari Sc</td></tr>
-      <tr><th>UDISE कोड</th><td>10071206704</td></tr>
-      <tr><th>प्रधानाध्यापक (Headmaster)</th><td>MANOJ KUMAR CHAUDHARY</td></tr>
-      <tr><th>स्थिति (Status)</th><td>Operational (सक्रिय)</td></tr>
-      <tr><th>प्रबंधन (Management)</th><td>Department of Education (सरकारी)</td></tr>
-      <tr><th>बोर्ड (Affiliation)</th><td>Bihar Recognized / Board of School Education</td></tr>
-      <tr><th>श्रेणी (Category)</th><td>Primary with Upper Primary (कक्षा 1 से 8)</td></tr>
-      <tr><th>विद्यालय प्रकार</th><td>Co-educational (सह-शिक्षा)</td></tr>
-      <tr><th>शिक्षा का माध्यम</th><td>हिंदी माध्यम (Hindi Medium)</td></tr>
-      <tr><th>फीस एवं नामांकन</th><td>RTE Act (2009) के तहत निःशुल्क शिक्षा; विद्यालय कार्यालय से सीधा नामांकन</td></tr>
-    </table>
-  </div>
-</section>
-
-<section class="section" id="teachers">
-  <h2>शिक्षक विवरण (Teachers)</h2>
-  <div class="cards">
-    <div class="card stat-card">
-      <div class="num">11</div>
-      <p>कुल शिक्षक (Total Teachers)</p>
-    </div>
-    <div class="card stat-card">
-      <div class="num">1</div>
-      <p>पुरुष शिक्षक (Male)</p>
-    </div>
-    <div class="card stat-card">
-      <div class="num">10</div>
-      <p>महिला शिक्षिका (Female)</p>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="facilities">
-  <h2>विद्यालय की सुविधाएँ</h2>
-  <div class="cards">
-    <div class="card">🏫<h3>क्लासरूम</h3><p>11 कमरे उपलब्ध</p></div>
-    <div class="card">📚<h3>लाइब्रेरी</h3><p>226 किताबें उपलब्ध</p></div>
-    <div class="card">⚡<h3>बिजली</h3><p>बिजली की उपलब्धता</p></div>
-    <div class="card">💧<h3>पीने का पानी</h3><p>RO / Tap एवं हैंडपंप से पानी</p></div>
-    <div class="card">🚻<h3>लड़कों का शौचालय</h3><p>अलग शौचालय सुविधा</p></div>
-    <div class="card">🚻<h3>लड़कियों का शौचालय</h3><p>अलग शौचालय सुविधा</p></div>
-    <div class="card">⚽<h3>खेल का मैदान</h3><p>उपलब्ध</p></div>
-    <div class="card">🍲<h3>मध्याह्न भोजन</h3><p>सरकारी Mid-Day Meal उपलब्ध</p></div>
-  </div>
-</section>
-
-<section class="section" id="gallery">
-  <h2>विद्यालय फोटो गैलरी</h2>
-  <div class="gallery">
-    <img src="IMG-20261129-WA7000.jpg" alt="विद्यालय का प्रवेश द्वार">
-    <img src="IMG-20261129-WA0017.jpg" alt="विद्यालय परिसर">
-    <img src="IMG-20261129-WA0018.jpg" alt="विद्यालय भवन">
-  </div>
-</section>
-
-<section class="section" id="address">
-  <h2>पता एवं स्थान (Location & Address)</h2>
-  <ul class="info-list">
-    <li><b>पूरा पता:</b> At Gaiari Ward 15, PO Gaiyari, Araria - 854311</li>
-    <li><b>गाँव (Village):</b> Gaiyari</li>
-    <li><b>क्लस्टर (Cluster):</b> U.M.S. Gaiyari S.C</li>
-    <li><b>प्रखंड (Block):</b> Araria</li>
-    <li><b>जिला (District):</b> Araria</li>
-    <li><b>राज्य (State):</b> Bihar</li>
-    <li><b>पिन कोड (PIN Code):</b> 854311</li>
-    <li><b>क्षेत्र प्रकार:</b> Rural (ग्रामीण)</li>
-  </ul>
-</section>
-
-<section class="section">
-  <h2>आस-पास के स्कूल</h2>
-  <div class="cards">
-    <div class="card"><h3>MDR Islamiya Gaiyari</h3><p> Pr. with Up.Pr. Sec. and H.Sec. (UDISE :10071206705)गैयारी, अररिया</p></div>
-    <div class="card"><h3>MS Gaiyari</h3><p>Primary with Upper Primary (UDISE: 10071206701)गैयारी, अररिया</p></div>
-    <div class="card"><h3>UHS Gaiyari</h3><p>Primary with Upper Primary (UDISE: 10071206701)</p></div>
-    <div class="card"><h3>Ps Rampur Kodar Katti Phool Kumar Tola</h3><p>Primary  (UDISE: 10071208202)</p></div>
-  </div>
+  <div id="leaveMessage"></div>
 </section>
 
 <footer>
-    © 2026 UMS Gaiyari SC, Araria, Bihar · विद्यालय वेबसाइट
+  <h3>UMS GAIYARI SC</h3>
+  <p>Gaiyari, Ward No. 15, Araria, Bihar</p>
+  <p>© 2026 UMS GAIYARI SC. All Rights Reserved.</p>
 </footer>
 
+<script src="login.js"></script>
+
+<script>
+document.getElementById("leaveForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const fromDate = new Date(this.fromDate.value);
+  const toDate = new Date(this.toDate.value);
+
+  if (toDate < fromDate) {
+    alert("छुट्टी की समाप्ति तारीख, शुरू होने की तारीख से पहले नहीं हो सकती।");
+    return;
+  }
+
+  document.getElementById("leaveMessage").innerHTML =
+    "आपका आवेदन फॉर्म भर गया है। इसे जमा करने के लिए विद्यालय कार्यालय से संपर्क करें।";
+
+  this.reset();
+});
+</script>
+
 </body>
-     <script src="login.js"></script>
 </html>
-  
-</html>
-      
