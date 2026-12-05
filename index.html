@@ -140,6 +140,29 @@
 </footer>
 
 <script src="login.js"></script>
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyAxRXhJrq277YCjFCfsz94m85FCj99o6vg",
+    authDomain: "ums-gaiyari-sc.firebaseapp.com",
+    projectId: "ums-gaiyari-sc",
+    storageBucket: "ums-gaiyari-sc.firebasestorage.app",
+    messagingSenderId: "702665765333",
+    appId: "1:702665765333:web:163aef21904232ef100d5c",
+    measurementId: "G-S6693LCW7W"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+    </script>
 </body>
 </html>
 
