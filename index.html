@@ -134,7 +134,25 @@
     </div>
   </div>
 </section>
+<form id="login-form" class="bg-black text-white p-6 rounded-lg border border-gray-800 flex flex-col gap-4">
+  <h2 class="text-xl font-bold">लॉग इन करें</h2>
+  <input type="email" id="email" placeholder="ईमेल" required class="bg-gray-900 border border-gray-700 p-2 rounded text-white">
+  <input type="password" id="password" placeholder="पासवर्ड" required class="bg-gray-900 border border-gray-700 p-2 rounded text-white">
+  <button type="submit" class="bg-white text-black font-bold p-2 rounded">लॉग इन</button>
+</form>
 
+<script>
+  document.getElementById('login-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const email = document.getElementById('email').value;
+    const password = document.getElementById('password').value;
+    if (typeof handleLogin === 'function') {
+      handleLogin(email, password);
+    } else {
+      alert("लॉग इन फ़ंक्शन लोड नहीं हुआ है।");
+    }
+  });
+      </script>
 <footer>
     © 2026 UMS Gaiyari SC, Araria, Bihar · विद्यालय वेबसाइट
 </footer>
