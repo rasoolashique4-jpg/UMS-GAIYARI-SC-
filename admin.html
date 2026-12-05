@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UMS GAIYARI SC - Admin Login</title>
+<style>
+body {
+    font-family: Arial;
+    background: #eaf0f5;
+    padding: 20px;
+}
+.login {
+    max-width: 380px;
+    margin: 70px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #bbb;
+}
+h2 {
+    text-align: center;
+    color: #075b38;
+}
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background: #087b45;
+    color: white;
+    border: 0;
+    border-radius: 6px;
+}
+</style>
+</head>
+<body>
+
+<div class="login">
+<h2>UMS GAIYARI SC</h2>
+<h3>Admin Login</h3>
+
+<form onsubmit="event.preventDefault(); alert('Login system abhi connect nahi hai.');">
+<label>Email</label>
+<input type="email" placeholder="Admin Email" required>
+
+<label>Password</label>
+<input type="password" placeholder="Password" required>
+
+<button type="submit">LOGIN</button>
+</form>
+</div>
+
+</body>
+</html>
