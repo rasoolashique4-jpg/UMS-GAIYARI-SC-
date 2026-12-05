@@ -1,1 +1,132 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMS GAIYARI SC - Leave Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef3f8;
+            margin: 0;
+            padding: 20px;
+        }
 
+        .container {
+            max-width: 450px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #ccc;
+        }
+
+        h2 {
+            text-align: center;
+            color: #075b38;
+        }
+
+        label {
+            display: block;
+            margin-top: 14px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            margin-top: 6px;
+            box-sizing: border-box;
+            border: 1px solid #bbb;
+            border-radius: 6px;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 20px;
+            background: #087b45;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 17px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>UMS GAIYARI SC</h2>
+    <h2>Leave Application</h2>
+
+    <form id="leaveForm">
+
+        <label>आवेदन कौन कर रहा है?</label>
+        <select id="applicant" required>
+            <option value="">चुनें</option>
+            <option>Student</option>
+            <option>Teacher</option>
+        </select>
+
+        <label>नाम</label>
+        <input type="text" id="name" required>
+
+        <label>कक्षा</label>
+        <select id="class">
+            <option value="">कक्षा चुनें</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+        </select>
+
+        <label>छुट्टी शुरू होने की तारीख</label>
+        <input type="date" id="startDate" required>
+
+        <label>छुट्टी समाप्त होने की तारीख</label>
+        <input type="date" id="endDate" required>
+
+        <label>छुट्टी का कारण</label>
+        <textarea id="reason" rows="3" required></textarea>
+
+        <button type="submit">आवेदन भेजें</button>
+    </form>
+
+    <p id="message"></p>
+</div>
+
+<script>
+document.getElementById("leaveForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const application = {
+        applicant: document.getElementById("applicant").value,
+        name: document.getElementById("name").value,
+        class: document.getElementById("class").value,
+        startDate: document.getElementById("startDate").value,
+        endDate: document.getElementById("endDate").value,
+        reason: document.getElementById("reason").value
+    };
+
+    if (application.endDate < application.startDate) {
+        alert("छुट्टी की समाप्ति तारीख सही चुनें।");
+        return;
+    }
+
+    let records = JSON.parse(localStorage.getItem("leaveApplications") || "[]");
+    records.push(application);
+    localStorage.setItem("leaveApplications", JSON.stringify(records));
+
+    document.getElementById("message").innerText =
+        "आवेदन इस मोबाइल में सेव हो गया।";
+
+    document.getElementById("leaveForm").reset();
+});
+</script>
+
+</body>
+  </html>
